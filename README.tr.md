@@ -1,5 +1,9 @@
 # dogrusalmodel: tam / kısıtlı model karşılaştırması (R)
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="42'den 70'e çıkan dört sınıf ortalaması; F 4,56, p 0,017" width="100%">
+</p>
+
 [English](README.md)
 
 Test edilmiş, Türkçe yorum veren bir doğrusal modeller R paketi. Yaklaşım bir

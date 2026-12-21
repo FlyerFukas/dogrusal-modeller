@@ -1,7 +1,7 @@
 # dogrusal-modeller
 
 <p align="center">
-  <img src=".github/kapak.png" alt="Four class means rising from 42 to 70, with an F test result" width="100%">
+  <img src=".github/kapak.gif" alt="Four class means rising from 42 to 70; F is 4.56 and p is 0.017" width="100%">
 </p>
 
 <p align="center"><b>Linear models in R, reduced to one question: does the full model fit better than the one your hypothesis allows?</b></p>
