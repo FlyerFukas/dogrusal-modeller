@@ -1,0 +1,12 @@
+# Genel doğrusal kısıt C·b = d: "1. ve 2. ürünün ortalaması eşit, 3. ürün 10 birim fazla" (uydurma veri)
+library(dogrusalmodel)
+set.seed(505)
+urun <- factor(rep(c("U1", "U2", "U3"), each = 10))
+y <- round(c(50, 51, 61)[urun] + rnorm(30, sd = 3), 1)
+tam <- lm(y ~ 0 + urun)
+C <- rbind(c(1, -1, 0), c(-1, 0, 1))
+kisitli <- dogrusal_kisit(tam, C, d = c(0, 10))
+print(model_karsilastir(tam, kisitli, hipotez = "a1 = a2 ve a3 - a1 = 10"))
+# Aynı hipotez formüllerle, data.frame ve açık eksik politikasıyla:
+v <- data.frame(y = c(y, NA), urun = factor(c(as.character(urun), "U1")))
+print(formul_karsilastir(y ~ 0 + urun, y ~ 1, v, eksik = "dusur")$yorum)

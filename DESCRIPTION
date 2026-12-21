@@ -1,0 +1,19 @@
+Package: dogrusalmodel
+Type: Package
+Title: Doğrusal Modeller: Tam / Kısıtlı Model Karşılaştırması
+Version: 0.1.0
+Authors@R: person("Furkan", "Akduman", role = c("aut", "cre"),
+    email = "250136320+FlyerFukas@users.noreply.github.com")
+Description: Tam ve kısıtlı model yaklaşımının test edilmiş
+    uygulaması: kategori vektörleri, doğrusal bağımsızlık ve denk modeller,
+    hipotezden kısıtlı model türetme ve yanılgı kareleri toplamlarının F ile
+    karşılaştırılması; tek ortalama, grup ortalamaları, doğrusallık, eğilim,
+    iki nitel özellik (etkileşim) ve gruplu doğrusallık (paralellik) testleri.
+    Her test Türkçe yorumlu, varsayım denetimli bir "sonuc" nesnesi döndürür.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: stats, MASS, jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

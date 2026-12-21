@@ -1,0 +1,10 @@
+# Mağaza türü × raf konumu: satış adedi, etkileşim var mı? (uydurma veri)
+library(dogrusalmodel)
+set.seed(303)
+tur <- rep(c("market", "eczane"), each = 18)
+konum <- rep(rep(c("göz", "alt", "üst"), each = 6), 2)
+etki <- c(göz = 12, alt = 4, üst = 7)[konum] + ifelse(tur == "market", 3, 0) + ifelse(tur == "market" & konum == "göz", 5, 0)
+adet <- round(20 + etki + rnorm(36, sd = 3))
+r <- iki_faktor_cozumle(adet, tur, konum, sira_a = c("market", "eczane"), sira_b = c("göz", "alt", "üst"))
+print(r$etkilesimsizlik)
+print(r$toplamsal_A)   # etkileşim anlamlıysa varsayım uyarısı taşır
