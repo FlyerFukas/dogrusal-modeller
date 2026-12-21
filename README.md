@@ -1,4 +1,4 @@
-# dogrusal-modeller
+# Linear Models
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Four class means rising from 42 to 70; F is 4.56 and p is 0.017" width="100%">
@@ -22,8 +22,8 @@ You write the question as a full model and the hypothesis as a restricted one. T
 ## Install
 
 ```bash
-git clone https://github.com/FlyerFukas/dogrusal-modeller.git
-R CMD INSTALL dogrusal-modeller
+git clone https://github.com/FlyerFukas/linear-models.git
+R CMD INSTALL linear-models
 ```
 
 It depends on `stats`, `MASS` and `jsonlite`.

@@ -27,8 +27,8 @@ verir ve her sonucu Türkçe yorum, etki büyüklüğü ve denetlenmiş varsayı
 R 4.1 ya da üstü. Bağımlılık yalnız `stats`, `MASS`, `jsonlite`.
 
 ```bash
-git clone https://github.com/FlyerFukas/dogrusal-modeller.git
-R CMD INSTALL dogrusal-modeller
+git clone https://github.com/FlyerFukas/linear-models.git
+R CMD INSTALL linear-models
 ```
 
 ## Kullanım
